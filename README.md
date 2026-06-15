@@ -6,7 +6,7 @@ I'm from Hokkaido in Japan.
 Go to profile</a>
 
 ## Status
-![My Discord](https://discord-readme-badge.vercel.app/api?id=544462843630845964)
+![My Discord](https://discord-readme-badge.vercel.app/api?id=1371019172112240722)
 
 <p align="left">
   <img alt="Top Langs" height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baconandmiso&layout=compact&theme=tokyonight" />
